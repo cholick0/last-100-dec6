@@ -1,0 +1,1 @@
+Bangun entri untuk bounty make.fun u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574 (What You'd Do With Your Last $100, $2): satu baris ≤280 karakter berisi persis apa yang dibelanjakan dengan $100 terakhir dan kenapa, ditulis program ke /output/entry.txt sesuai gate kit.
